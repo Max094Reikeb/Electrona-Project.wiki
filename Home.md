@@ -8,10 +8,10 @@ Electrona also works with Patchouli Books. The Electronic Tablet gives you many 
 WARNING : Patchouli Books have been dropped since r1.2 version, so use the website instead.
 
 # Links
-Website: [http://max-electrona.000webhostapp.com/](http://max-electrona.000webhostapp.com/)
+Website: [http://max-electrona.000webhostapp.com/](http://max-electrona.000webhostapp.com/)<br />
 Discord: [http://discord.gg/wYs7FSq](http://discord.gg/wYs7FSq)
 
 # Project members
-Artists - Aixiis, Darklaime, Fredzik2, ItzFred, Rekteditor, titedog
-Translators - Amirs, DanteMinecraft
-Contributors - CrispyChips, Hidan, Itayfeder, MrScautHD, ShadowTheFourth, SizableShrimp
+Artists - Aixiis, Darklaime, Fredzik2, ItzFred, Rekteditor, titedog<br />
+Translators - Amirs, DanteMinecraft<br />
+Contributors - CrispyChips, Hidan, Itayfeder, MrScautHD, ShadowTheFourth, SizableShrimp<br />
