@@ -1,4 +1,5 @@
 # Overview
+This version is, again, a big version, that adds and changes a lot of Electrona's content.
 
 # Changes
 ### ADVANCEMENTS
