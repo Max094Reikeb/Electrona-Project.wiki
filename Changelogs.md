@@ -7,4 +7,4 @@
 |   r1.0.2  |   1.14.4        |  Minor   |  Stable   | Released       | Page |
 |   r1.0.1  |   1.14.4        |  Minor   |  Stable   | Released       | Page |
 |   r1.0    |   1.14.4        |  Major   |  Stable   | Released       | Page |
-|   a0.9    |   1.14.4        |  Major   |  Snapshot | Released       | Page |
+|   a0.9    |   1.14.4        |  Major   |  Snapshot | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-a0.9) |
