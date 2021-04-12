@@ -6,15 +6,15 @@ This is the changelog of the first stable version of Electrona.
 - Added advancement "New Tools!"
 
 ### BLOCKS
-- Added Blue Cables (transfer energy from battery to machines)
-- Added Cables (transfer energy from generators to batteries and machines)
+- Added Blue Cables
+- Added Cables
 
 ### ITEMS
 - Added Steel Tools
 
 ### GUIs
-- Added advanced tooltip for the Converter GUI (arrow)
-- Added advanced tooltip for the XP Generator GUI (biggest green bottle)
+- Added advanced tooltip for the Converter GUI
+- Added advanced tooltip for the XP Generator GUI
 - Modified GUI of the EL Converter
 - Modified GUI of the Teleporter
 
