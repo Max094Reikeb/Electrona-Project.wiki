@@ -1,0 +1,10 @@
+| Mod build |    MC build(s)  | Category | Stability |     Status     | Wiki |
+| --------- | --------------- | -------- | --------- | -------------- | ---- |
+|   r2.1    |   1.16.5.       |  Minor   |  Stable   | Planned        | Page |
+|   r2.0    |   1.16.5        |  Major   |  Snapshot | In Development | Page |
+|   r1.2    |   1.16.4        |  Major   |  Stable   | Released       | Page |
+|   r1.1    | 1.14.4 & 1.15.2 |  Major   |  Stable   | Released       | Page |
+|   r1.0.2  |   1.14.4        |  Minor   |  Stable   | Released       | Page |
+|   r1.0.1  |   1.14.4        |  Minor   |  Stable   | Released       | Page |
+|   r1.0    |   1.14.4        |  Major   |  Stable   | Released       | Page |
+|   a0.9    |   1.14.4        |  Major   |  Snapshot | Released       | Page |
