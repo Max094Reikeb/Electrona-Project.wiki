@@ -18,6 +18,7 @@ This version is a breaking-change version that abandons MCreator. The full code 
 
 ### BLOCKS
 - Added Nuclear Bomb
+- Added Radioactive Dirt
 - Added Water Cable
 - Modified Cable and Blue Cable (custom model)
 - Modified the list of warm biomes the Heat Generator auto-generates energy in.
