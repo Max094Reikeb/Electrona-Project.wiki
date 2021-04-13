@@ -18,6 +18,7 @@ This version is a breaking-change version that abandons MCreator. The full code 
 
 ### BLOCKS
 - Added Nuclear Bomb
+- Added Water Cable
 - Modified Cable and Blue Cable (custom model)
 - Modified the list of warm biomes the Heat Generator auto-generates energy in.
 - Technical changes for the Cooler, the Empty Cell, the Heat Generator, the Nuclear Generator Controller, the Singularity and the Water Turbine.
@@ -27,6 +28,9 @@ This version is a breaking-change version that abandons MCreator. The full code 
 
 ### GAMERULES
 - Added doNuclearBombsExplode
+
+### GUIs
+- Modified Purificator's GUI
 
 ### ITEMS
 - Added Portable Teleporter
