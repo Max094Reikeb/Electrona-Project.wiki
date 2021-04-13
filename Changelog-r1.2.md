@@ -3,8 +3,8 @@ This version is, again, a big version, that adds and changes a lot of Electrona'
 
 # Changes
 ### ADVANCEMENTS
-- Added advancement "I Am... Inevitable!"
-- Modified Advancements "goal" into "task" (except for "I Am... Inevitable!")
+- Added "I Am... Inevitable!"
+- Modified "goal" into "task"
 
 ### BLOCKS
 - Added Block of Lead
@@ -25,7 +25,7 @@ This version is, again, a big version, that adds and changes a lot of Electrona'
 - Tweeked resistance and hardness for all blocks
 
 ### GAMERULES
-- Added gamerule doBlackholesExist to true by default
+- Added doBlackholesExist
 
 ### ITEMS
 - Added Gold Powder
