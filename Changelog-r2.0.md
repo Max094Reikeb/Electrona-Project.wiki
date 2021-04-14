@@ -39,6 +39,8 @@ This version is a breaking-change version that abandons MCreator. The full code 
 ### TAGS
 - Added forge:electrona/generators
 - Added forge:electrona/steel_tools
+- Added forge:electrona/water_cable
+- Modified forge:electrona/has_water_tank
 
 ### FIXES
 - Bugfix [ER08] : Missing translations
