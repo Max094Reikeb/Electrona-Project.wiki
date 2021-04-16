@@ -27,6 +27,9 @@ This version is a breaking-change version that abandons MCreator. The full code 
 ### ENCHANTMENTS
 - Modified Thundering and Smelting. They now make the tool loose durability depending on the Unbreaking enchantment.
 
+### EVENTS
+- Added custom `TeleporterUseEvent` triggered before and after an entity teleport itself with the Teleporter. Useful for modmakers that use ELectrona for dependency.
+
 ### GAMERULES
 - Added doNuclearBombsExplode
 
