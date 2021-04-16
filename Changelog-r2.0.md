@@ -30,6 +30,7 @@ This version also adds custom events that are useful for modmakers that use Elec
 
 ### EVENTS
 - Added custom `CompressionEvent`
+- Added custom `NuclearExplosionEvent`
 - Added custom `PurificationEvent`
 - Added custom `TeleporterUseEvent`
 
