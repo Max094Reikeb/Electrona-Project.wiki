@@ -39,6 +39,7 @@ This version also adds custom events that are useful for modmakers that use Elec
 
 ### GUIs
 - Modified Purificator's GUI
+- Modified Teleporter's GUI
 
 ### ITEMS
 - Added Portable Teleporter
