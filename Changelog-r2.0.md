@@ -44,6 +44,9 @@ This version also adds custom events that are useful for modmakers that use Elec
 ### ITEMS
 - Added Portable Teleporter
 
+### STRUCTURES
+- Added new Engineer house for Snowy biome
+
 ### TAGS
 - Added forge:electrona/generators
 - Added forge:electrona/steel_tools
