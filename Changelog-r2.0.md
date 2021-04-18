@@ -46,6 +46,7 @@ This version also adds custom events that are useful for modmakers that use Elec
 
 ### STRUCTURES
 - Added new Engineer house for Snowy biome
+- Modified all Engineer houses's wood by log.
 
 ### TAGS
 - Added forge:electrona/generators
