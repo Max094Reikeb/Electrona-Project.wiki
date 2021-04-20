@@ -4,4 +4,7 @@ This version is a minor update that changes few things and fixes few bugs. Its c
 # Changes
 
 ### IMPROVEMENTS
-- Technical changes for the Portable Teleporter.
+- Technical changes for the Nuclear Explosion and the Portable Teleporter.
+
+### PARTICLES
+- Added portal particles on teleportation.
