@@ -1,5 +1,5 @@
 # Overview
-This version is a minor update that changes few things and fixes few bugs. Its code name is "Light & Sound update".
+Another major update more focused about the sound and aspect of the game. Its code name is "Light & Sound update".
 
 # Changes
 
@@ -12,6 +12,8 @@ This version is a minor update that changes few things and fixes few bugs. Its c
 
 ### PARTICLES
 - Added portal particles on teleportation.
+- Added Radioactive Fallout particles
+- Modified Dark Matter particles
 
 ### SOUNDS
 - Added block.water_pump.pump
