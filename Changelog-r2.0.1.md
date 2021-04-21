@@ -12,5 +12,8 @@ This version is a minor update that changes few things and fixes few bugs. Its c
 ### PARTICLES
 - Added portal particles on teleportation.
 
+### SOUNDS
+- Added block.water_pump.pump
+
 ### STRUCTURES
 - Modified Engineer's snowy house
