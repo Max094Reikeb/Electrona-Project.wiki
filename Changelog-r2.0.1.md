@@ -4,7 +4,8 @@ This version is a minor update that changes few things and fixes few bugs. Its c
 # Changes
 
 ### IMPROVEMENTS
-- Technical changes for the Nuclear Explosion and the Portable Teleporter.
+- Reorganized the sound system
+- Technical changes for the Nuclear Explosion and the Portable Teleporter
 
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
