@@ -27,3 +27,6 @@ Another major update more focused about the sound and aspect of the game. Its co
 ### STRUCTURES
 - Added Ruins that spawn in Nuclear Biome
 - Modified Engineer's snowy house
+
+### TAGS
+- Added forge:panes
