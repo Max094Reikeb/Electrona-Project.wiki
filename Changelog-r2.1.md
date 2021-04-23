@@ -7,6 +7,12 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Reorganized the sound system
 - Technical changes for the Nuclear Explosion and the Portable Teleporter
 
+### BIOMES
+- Added Nuclear Biome
+
+### BLOCKS
+- Added Chardwood Log
+
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
 
@@ -19,4 +25,5 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Added block.water_pump.pump
 
 ### STRUCTURES
+- Added Ruins that spawn in Nuclear Biome
 - Modified Engineer's snowy house
