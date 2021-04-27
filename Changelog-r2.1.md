@@ -12,6 +12,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 
 ### BLOCKS
 - Added Chardwood Log
+- Modified Purificator's model and texture
 
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
