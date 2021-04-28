@@ -14,6 +14,9 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Added Chardwood Log
 - Modified Purificator's model and texture
 
+### ENTITIES
+- Added Radioactive Zombie
+
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
 
