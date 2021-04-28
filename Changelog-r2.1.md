@@ -20,6 +20,9 @@ Another major update more focused about the sound and aspect of the game. Its co
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
 
+### ITEMS
+- Added Geiger Pointer
+
 ### PARTICLES
 - Added portal particles on teleportation.
 - Added Radioactive Fallout particles
