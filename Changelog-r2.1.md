@@ -5,7 +5,8 @@ Another major update more focused about the sound and aspect of the game. Its co
 
 ### IMPROVEMENTS
 - Reorganized the sound system
-- Technical changes for the Nuclear Explosion and the Portable Teleporter
+- Technical changes for Portable Teleporter
+- Changes for the Nuclear Explosion and now, biomes around the explosion are changed into Nuclear Biome
 
 ### BIOMES
 - Added Nuclear Biome
