@@ -25,6 +25,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 
 ### ITEMS
 - Added Geiger Pointer
+- Modified Lead Armor's texture
 - Modified Portable Teleporter's texture
 
 ### PARTICLES
