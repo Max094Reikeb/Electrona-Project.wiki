@@ -24,7 +24,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Modified Nuclear Generator Controller's GUI
 
 ### ITEMS
-- Added Cosmic Gem
+- Added Cosmic Gem (with powers Invisibility, Strength, Teleportation and Yo-Yo)
 - Added Geiger Pointer
 - Modified Anti-Radiation Suit's texture
 - Modified Lead Armor's texture
