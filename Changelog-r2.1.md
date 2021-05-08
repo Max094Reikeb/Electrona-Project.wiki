@@ -18,7 +18,11 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Modified Singularity's texture, renderer and function
 
 ### ENTITIES
+- Added Energetic Lightning Bolt
 - Added Radioactive Zombie
+
+### EVENTS
+- Added custom `EntityStruckByEnergeticLightningEvent`
 
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
