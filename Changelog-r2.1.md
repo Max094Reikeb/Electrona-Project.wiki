@@ -9,6 +9,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Changes for the Nuclear Explosion and now, biomes around the explosion are changed into Nuclear Biome
 
 ### BIOMES
+- Added Energetic Lightning Rod
 - Added Nuclear Biome
 
 ### BLOCKS
