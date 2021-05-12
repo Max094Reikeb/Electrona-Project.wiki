@@ -11,6 +11,8 @@ Another major update more focused about the sound and aspect of the game. Its co
 ### BIOMES
 - Added Energetic Lightning Rod
 - Added Nuclear Biome
+- Added Radioactive Grass
+- Added Radioactive Tall Grass
 
 ### BLOCKS
 - Added Chardwood Log
@@ -29,7 +31,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Modified Nuclear Generator Controller's GUI
 
 ### ITEMS
-- Added Cosmic Gem (with powers Dimensional Travel, Invisibility, Strength, Teleportation and Yo-Yo)
+- Added Cosmic Gem (with powers Dimensional Travel, Invisibility, Knockback, Strength, Teleportation and Yo-Yo)
 - Added Geiger Pointer
 - Modified Electronic Circuit's texture
 - Modified Emitter's texture
