@@ -16,6 +16,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 
 ### BLOCKS
 - Added Chardwood Log
+- Added Gravitor
 - Modified Nuclear Bomb's blast radius
 - Modified Purificator's model and texture
 - Modified Singularity's texture, renderer and function
