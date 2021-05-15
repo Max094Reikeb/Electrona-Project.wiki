@@ -20,6 +20,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Modified Nuclear Bomb's blast radius
 - Modified Purificator's model and texture
 - Modified Singularity's texture, renderer and function
+- Modified Solar Panels's textures
 
 ### ENTITIES
 - Added Energetic Lightning Bolt
