@@ -9,14 +9,14 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Changes for the Nuclear Explosion and now, biomes around the explosion are changed into Nuclear Biome
 
 ### BIOMES
-- Added Energetic Lightning Rod
 - Added Nuclear Biome
-- Added Radioactive Grass
-- Added Radioactive Tall Grass
 
 ### BLOCKS
 - Added Chardwood Log
+- Added Energetic Lightning Rod
 - Added Gravitor
+- Added Radioactive Grass
+- Added Radioactive Tall Grass
 - Modified Nuclear Bomb's blast radius
 - Modified Purificator's model and texture
 - Modified Singularity's texture, renderer and function
