@@ -14,6 +14,8 @@ Another major update more focused about the sound and aspect of the game. Its co
 ### BLOCKS
 - Added Chardwood Log
 - Added Energetic Lightning Rod
+- Added Gravitonium Block
+- Added Gravitonium Ore
 - Added Gravitor
 - Added Radioactive Grass
 - Added Radioactive Tall Grass
@@ -35,6 +37,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 ### ITEMS
 - Added Cosmic Gem (with powers Dimensional Travel, Invisibility, Knockback, Strength, Teleportation and Yo-Yo)
 - Added Geiger Pointer
+- Added Gravitonium
 - Modified Anti-Radiation Suit's texture
 - Modified Electronic Circuit's texture
 - Modified Emitter's texture
