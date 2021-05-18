@@ -42,6 +42,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Modified Electronic Circuit's texture
 - Modified Emitter's texture
 - Modified Lead Armor's texture
+- Modified Lead Door's item texture
 - Modified Portable Teleporter's texture
 - Modified Wireless Booster texture
 
