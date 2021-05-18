@@ -38,6 +38,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Added Cosmic Gem (with powers Dimensional Travel, Invisibility, Knockback, Strength, Teleportation and Yo-Yo)
 - Added Geiger Pointer
 - Added Gravitonium
+- Added Gravity Device
 - Modified Anti-Radiation Suit's texture
 - Modified Electronic Circuit's texture
 - Modified Emitter's texture
