@@ -12,6 +12,6 @@ Website: [http://max-electrona.000webhostapp.com/](http://max-electrona.000webho
 Discord: [http://discord.gg/wYs7FSq](http://discord.gg/wYs7FSq)
 
 # Project members
-Artists - Aixiis, Darklaime, Fredzik2, ItzFred, Rekteditor, titedog<br />
-Translators - Amirs, DanteMinecraft<br />
+Artists - Aixiis, Fredzik2, ItzFred, NorthWestTreesGaming, Rekteditor, titedog<br />
+Translators - Amirs, DanteMinecraft, TheKralGame<br />
 Contributors - CrispyChips, Hidan, Itayfeder, MrScautHD, ShadowTheFourth, SizableShrimp<br />
