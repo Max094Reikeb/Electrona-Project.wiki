@@ -9,7 +9,7 @@ WARNING : Patchouli Books have been dropped since r1.2 version, so use the websi
 
 # Links
 Website: [http://max-electrona.000webhostapp.com/](http://max-electrona.000webhostapp.com/)<br />
-Crowdin: [https://crowdin.com/project/electrona](https://crowdin.com/project/electrona)
+Crowdin: [https://crowdin.com/project/electrona](https://crowdin.com/project/electrona)<br />
 Discord: [http://discord.gg/wYs7FSq](http://discord.gg/wYs7FSq)
 
 # Project members
