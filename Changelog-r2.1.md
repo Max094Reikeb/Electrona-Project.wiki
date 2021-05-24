@@ -8,6 +8,10 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Technical changes for Portable Teleporter
 - Changes for the Nuclear Explosion and now, biomes around the explosion are changed into Nuclear Biome
 
+### ARMORS
+- Modified Anti-Radiation Suit's texture
+- Modified Lead Armor's texture
+
 ### BIOMES
 - Added Nuclear Biome
 
