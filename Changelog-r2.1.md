@@ -44,12 +44,16 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Added Gravitonium
 - Added Gravity Device
 - Modified Anti-Radiation Suit's texture
+- Modified Biomass Cell's texture
 - Modified Electronic Circuit's texture
 - Modified Emitter's texture
+- Modified Empty Cell's texture
+- Modified Lava Cell's texture
 - Modified Lead Armor's texture
-- Modified Lead Door's item texture
+- Modified Lead Door's item's texture
 - Modified Portable Teleporter's texture
-- Modified Wireless Booster texture
+- Modified Water Cell's texture
+- Modified Wireless Booster's texture
 
 ### PARTICLES
 - Added portal particles on teleportation.
