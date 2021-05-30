@@ -24,6 +24,7 @@ Another major update more focused about the sound and aspect of the game. Its co
 - Added Gravitor
 - Added Radioactive Grass
 - Added Radioactive Tall Grass
+- Modified Conveyor's texture
 - Modified Nuclear Bomb's blast radius
 - Modified Purificator's model and texture
 - Modified Singularity's texture, renderer and function
