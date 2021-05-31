@@ -13,6 +13,6 @@ Crowdin: [https://crowdin.com/project/electrona](https://crowdin.com/project/ele
 Discord: [http://discord.gg/wYs7FSq](http://discord.gg/wYs7FSq)
 
 # Project members
-Artists - Aixiis, Fredzik2, ItzFred, NorthWestTreesGaming, Rekteditor, titedog<br />
+Artists - Aixiis, birb, Fredzik2, ItzFred, NorthWestTreesGaming, Rekteditor, titedog<br />
 Translators - Amirs, DanteMinecraft, TheKralGame<br />
 Contributors - CrispyChips, Hidan, Itayfeder, MrScautHD, ShadowTheFourth, SizableShrimp<br />
