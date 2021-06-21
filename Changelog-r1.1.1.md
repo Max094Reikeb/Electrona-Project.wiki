@@ -7,4 +7,4 @@ This is a minor bugfix update that fixes some stuff and add minor things to the 
 - Added new Gem power : flying
 
 ### FIXES
-- Bugfix [ER10] : Fatal error with servers
+- Bugfix [ER10] : Fatal errors with servers
