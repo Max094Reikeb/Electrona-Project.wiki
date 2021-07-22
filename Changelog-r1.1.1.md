@@ -5,6 +5,7 @@ This is a minor bugfix update that fixes some stuff and add minor things to the 
 
 ### IMPROVEMENTS
 - Added new Gem power : flying
+- Updated Forge to the latest RB
 
 ### COMMANDS
 - Added Charge command
