@@ -5,6 +5,7 @@ Another minor update more focused on improving aspects of the mod such as GUIs
 
 ### IMPROVEMENTS
 - Technical changes for the Gravity system
+- Technical changes for some models
 
 ### GUIs
 - Modified Nuclear Generator Controller's GUI
