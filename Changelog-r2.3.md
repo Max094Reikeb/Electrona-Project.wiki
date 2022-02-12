@@ -11,3 +11,4 @@ Another minor update more focused on improving aspects of the mod such as GUIs
 - Modified Mining Machine's GUI
 - Modified Nuclear Bomb's GUI
 - Modified Nuclear Generator Controller's GUI
+- Modified Purificator's GUI
