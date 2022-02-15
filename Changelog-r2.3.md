@@ -14,3 +14,6 @@ Another minor update more focused on improving aspects of the mod such as GUIs
 - Modified Nuclear Generator Controller's GUI
 - Modified Purificator's GUI
 - Modified Sprayer's GUI
+
+### FIXES
+- Bugfix [ER11] : Potential error where water tanks weren't saved
