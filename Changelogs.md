@@ -1,7 +1,8 @@
 | Mod build |    MC build(s)  | Category | Stability |     Status     | Wiki |
 | --------- | --------------- | -------- | --------- | -------------- | ---- |
-|   r2.3    |   1.17.1        |  Minor   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.3)
-|   r2.2    |   1.17.1        |  Minor   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.2)
+|   r2.4    |   1.17.1        |  Minor   |    -      |  WIP           | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.4)  |
+|   r2.3    |   1.17.1        |  Minor   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.3)  |
+|   r2.2    |   1.17.1        |  Minor   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.2)  |
 |   r2.1.1  |   1.16.5        |  Minor   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.1.1)|
 |   r2.1    |   1.16.5        |  Major   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.1)  |
 |   r2.0    |   1.16.5        |  Major   |  Stable   | Released       | [Page](https://github.com/Max094Reikeb/Electrona-Project/wiki/Changelog-r2.0)  |
