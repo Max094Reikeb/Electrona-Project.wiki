@@ -10,9 +10,9 @@ WARNING : Patchouli Books have been dropped since r1.2 version, so use the websi
 # Links
 Website: [http://max-electrona.000webhostapp.com/](http://max-electrona.000webhostapp.com/)<br />
 Crowdin: [https://crowdin.com/project/electrona](https://crowdin.com/project/electrona)<br />
-Discord: [http://discord.gg/wYs7FSq](http://discord.gg/wYs7FSq)
 
 # Project members
-Artists - Aixiis, birb, Fredzik2, ItzFred, NorthWestTreesGaming, Rekteditor, titedog<br />
-Translators - Amirs, DanteMinecraft, TheKralGame<br />
-Contributors - CrispyChips, Hidan, Itayfeder, MrScautHD, ShadowTheFourth, SizableShrimp<br />
+Artists - [aixiis](https://www.curseforge.com/members/aixiis), [Fredzik2](https://www.curseforge.com/members/fredzik2), [ItzFredTLC](https://www.curseforge.com/members/itzfredtlc), [NWTG](https://www.curseforge.com/members/northwesttreesgaming), [Parrazarre](https://www.curseforge.com/members/parrazarre), [rekteditor](https://www.curseforge.com/members/rekteditor), [titedog33](https://www.curseforge.com/members/titedog33)<br />
+Contributors - [Hidan97](https://www.curseforge.com/members/hidan97), [itayfeder](https://www.curseforge.com/members/itayfeder), [shadowthefourth](https://www.curseforge.com/members/shadowthefourth), [sweepyspud](https://www.curseforge.com/members/sweepyspud)<br />
+Developers - [Max094_Reikeb](https://www.curseforge.com/members/reikeb), [FirstMegaGame4](https://www.curseforge.com/members/firstmegagame4)<br />
+Translators - [DanteMinecraftDM](https://www.curseforge.com/members/danteminecraftdm), [DerAmirs](https://www.curseforge.com/members/deramirs), [thekralgame](https://www.curseforge.com/members/thekralgame)<br />
