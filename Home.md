@@ -8,7 +8,7 @@ Electrona also works with Patchouli Books. The Electronic Tablet gives you many 
 WARNING : Patchouli Books have been dropped since r1.2 version, so use the website instead.
 
 # Links
-Website: [https://max094reikeb.github.io/Electrona-Project/index.html](https://max094reikeb.github.io/Electrona-Project/index.html)<br />
+Website: [https://max094reikeb.github.io/Electrona-Project](https://max094reikeb.github.io/Electrona-Project)<br />
 Crowdin: [https://crowdin.com/project/electrona](https://crowdin.com/project/electrona)<br />
 
 # Project members
