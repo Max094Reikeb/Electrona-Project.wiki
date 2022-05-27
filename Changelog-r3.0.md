@@ -5,7 +5,7 @@ A new big update that ports Electrona to Minecraft 1.18.2!
 
 ### IMPROVEMENTS
 - Ported the mod to 1.18.2 version
-- Lot of optimisations and code improvements
+- Lot of optimisations and code improvements, added MaxiLib as dependency
 - Major changes with Cosmic Gem that can now register new powers if other mods use Electrona as dependency!
 
 ### BLOCKS
