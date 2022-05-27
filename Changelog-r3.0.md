@@ -17,5 +17,8 @@ A new big update that ports Electrona to Minecraft 1.18.2!
 ### COMMANDS
 - Added Set Biome command
 
+### ENTITIES
+- Added Radioactive Zombie's Head
+
 ### FIXES
 - Bugfix [ER12] : Duplication issue with the Hammer
